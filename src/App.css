@@ -1,65 +1,62 @@
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+.products-container {
+    padding: 40px;
+    text-align: center;
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background: #f1f5f9;
-}
-
-.login-container {
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.login-box {
-    background: white;
-    width: 500px;
-    height: 350px;
-    padding: 35px;
-    border-radius: 12px;
-    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
-}
-
-.login-box h1 {
-    margin-bottom: 10px;
+.products-container h1 {
+    margin-bottom: 30px;
     color: #1e293b;
 }
 
-.login-box p {
-    color: #64748b;
-    margin-bottom: 25px;
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
 }
 
-.login-box input {
+.product-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.product-card img {
     width: 100%;
-    padding: 12px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product-card h3 {
+    margin: 15px 0;
+}
+
+.product-card p {
+    color: #2563eb;
+    font-weight: bold;
     margin-bottom: 15px;
-    border: 1px solid #cbd5e1;
-    border-radius: 6px;
-    outline: none;
 }
 
-.login-box input:focus {
-    border-color: #2563eb;
-}
-
-.login-box button {
+.product-card button {
     width: 100%;
-    padding: 12px;
+    padding: 10px;
     background: #2563eb;
     color: white;
     border: none;
     border-radius: 6px;
     cursor: pointer;
-    font-size: 16px;
 }
 
-.login-box button:hover {
-    background: #1d4ed8;
+@media (max-width: 800px) {
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
 }

@@ -1,17 +1,27 @@
 
 import { useState } from "react";
 
-function LoginPage() {
+type LoginPageProps = {
+    onLogin: () => void;
+};
+
+function LoginPage({ onLogin }: LoginPageProps) {
 
     const [username, setUsername] = useState<string>("");
     const [password, setPassword] = useState<string>("");
 
     function handleLogin() {
-        if (username === "ali" && password === "1234") {
-            alert("Login successful!");
+
+        if (username === "admin" && password === "1234") {
+
+            onLogin();
+
         } else {
+
             alert("Username or password is incorrect!");
+
         }
+
     }
 
     return (
@@ -20,6 +30,7 @@ function LoginPage() {
             <div className="login-box">
 
                 <h1>Welcome Back</h1>
+
                 <p>Please login to your account</p>
 
                 <input
@@ -35,7 +46,6 @@ function LoginPage() {
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                 />
-                
 
                 <button onClick={handleLogin}>
                     Login
