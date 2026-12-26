@@ -1,27 +1,34 @@
-
 [
     {
         "id": 1,
         "name": "Laptop",
         "price": 25000000,
-        "image": "https://placehold.co/300x200?text=Laptop"
+        "image": "https://placehold.co/600x400/dbeafe/1d4ed8?text=Laptop",
+        "description": "A fast and light laptop for study, work and programming.",
+        "features": ["16 GB RAM", "512 GB SSD", "14 inch display"]
     },
     {
         "id": 2,
         "name": "Headphone",
         "price": 1500000,
-        "image": "https://placehold.co/300x200?text=Headphone"
+        "image": "https://placehold.co/600x400/dbeafe/1d4ed8?text=Headphone",
+        "description": "Comfortable wireless headphones with clear sound.",
+        "features": ["Bluetooth", "30 hour battery", "Built-in microphone"]
     },
     {
         "id": 3,
         "name": "Keyboard",
         "price": 2000000,
-        "image": "https://placehold.co/300x200?text=Keyboard"
+        "image": "https://placehold.co/600x400/dbeafe/1d4ed8?text=Keyboard",
+        "description": "A mechanical keyboard that feels great for typing.",
+        "features": ["Mechanical switches", "Backlight", "USB-C"]
     },
     {
         "id": 4,
         "name": "Mouse",
         "price": 800000,
-        "image": "https://placehold.co/300x200?text=Mouse"
+        "image": "https://placehold.co/600x400/dbeafe/1d4ed8?text=Mouse",
+        "description": "A precise, ergonomic mouse for everyday use.",
+        "features": ["Wireless", "Adjustable DPI", "Silent click"]
     }
 ]

@@ -1,5 +1,7 @@
 
 import { useState } from "react";
+import type * as React from "react";
+import { useDocumentTitle } from "../hooks/useDocumentTitle";
 
 type LoginPageProps = {
     onLogin: () => void;
@@ -10,7 +12,11 @@ function LoginPage({ onLogin }: LoginPageProps) {
     const [username, setUsername] = useState<string>("");
     const [password, setPassword] = useState<string>("");
 
-    function handleLogin() {
+    useDocumentTitle("Login");
+
+    function handleLogin(e: React.FormEvent) {
+
+        e.preventDefault();
 
         if (username === "admin" && password === "1234") {
 
@@ -27,7 +33,7 @@ function LoginPage({ onLogin }: LoginPageProps) {
     return (
         <div className="login-container">
 
-            <div className="login-box">
+            <form className="login-box" onSubmit={handleLogin}>
 
                 <h1>Welcome Back</h1>
 
@@ -47,11 +53,11 @@ function LoginPage({ onLogin }: LoginPageProps) {
                     onChange={(e) => setPassword(e.target.value)}
                 />
 
-                <button onClick={handleLogin}>
+                <button type="submit">
                     Login
                 </button>
 
-            </div>
+            </form>
 
         </div>
     );
